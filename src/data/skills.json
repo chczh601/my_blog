@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Microsoft Office",
+    "category": "办公软件",
+    "level": 90,
+    "icon": "FileText"
+  },
+  {
+    "name": "Excel",
+    "category": "办公软件",
+    "level": 85,
+    "icon": "Table"
+  },
+  {
+    "name": "PowerPoint",
+    "category": "办公软件",
+    "level": 88,
+    "icon": "Presentation"
+  },
+  {
+    "name": "SQL",
+    "category": "数据处理",
+    "level": 75,
+    "icon": "Database"
+  },
+  {
+    "name": "SPSS",
+    "category": "数据分析",
+    "level": 70,
+    "icon": "BarChart"
+  },
+  {
+    "name": "数据分析",
+    "category": "数据分析",
+    "level": 80,
+    "icon": "TrendingUp"
+  },
+  {
+    "name": "Power BI",
+    "category": "数据可视化",
+    "level": 75,
+    "icon": "PieChart"
+  },
+  {
+    "name": "Tableau",
+    "category": "数据可视化",
+    "level": 70,
+    "icon": "LineChart"
+  },
+  {
+    "name": "内容编辑",
+    "category": "内容创作",
+    "level": 85,
+    "icon": "Edit"
+  },
+  {
+    "name": "网站布局",
+    "category": "技术理解",
+    "level": 65,
+    "icon": "Layout"
+  }
+]
